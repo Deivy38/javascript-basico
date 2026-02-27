@@ -8,22 +8,22 @@
 // ██████  VARIABLES (Tests 1-6) ████████████████████████
 
 // Test 1:
-const nuevaString = null;
+const nuevaString = "hola jhonny "
 
 // Test 2:
-const nuevoNum = null;
+const nuevoNum = 24;
 
 // Test 3:
-const nuevoBool = null;
+const nuevoBool = true;
 
 // Test 4:
-const nuevaResta = null;
+const nuevaResta 10 - 5 === 5;
 
 // Test 5:
 const nuevaMultiplicacion = null;
 
 // Test 6:
-const nuevoModulo = null;
+
 
 // ██████  FUNCIONES (Tests 7-35) ████████████████████████
 
@@ -33,43 +33,44 @@ function devolverString(str) {
 }
 
 // Test 8:
-function suma(x, y) {}
+function suma(x, y) 
+
 
 // Test 9:
 function resta(x, y) {}
-
+retur x - y
 // Test 10:
 function divide(x, y) {}
-
+retur 
 // Test 11:
 function multiplica(x, y) {}
 
 // Test 12:
 function sonIguales(x, y) {}
-
+retur x === y ;
 // Test 13:
-function tienenMismaLongitud(str1, str2) {}
+function tienenMismaLongitud(str1, str2) {return str1.length === str2.length}
 
 // Test 14:
-function menosQueNoventa(num) {}
+function menosQueNoventa(num) {return nun}
 
 // Test 15:
-function mayorQueCincuenta(num) {}
+function mayorQueCincuenta(num) {return }
 
 // Test 16:
-function obtenerResto(x, y) {}
+function obtenerResto(x, y) {return x % y}
 
 // Test 17:
-function esPar(num) {}
+function esPar(num) {return nun / === 0 }
 
 // Test 18:
-function esImpar(num) {}
+function esImpar(num) {return nun / === 1}
 
 // Test 19:
-function elevarAlCuadrado(num) {}
+function elevarAlCuadrado(num) {return nun *2*}
 
 // Test 20:
-function elevarAlCubo(num) {}
+function elevarAlCubo(num) {return nun *3*}
 
 // Test 21:
 function elevar(num, exponent) {}
